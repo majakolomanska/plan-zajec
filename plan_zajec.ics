@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:Podstawy rachunkowości (mgr Dominika Bielec)
 DTSTART;TZID=Europe/Warsaw:20261209T104500
 DTEND;TZID=Europe/Warsaw:20261209T121500
-UID:202612091045-24549@szkolafilmowa
+UID:202612091045-1895@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Dominika Bielec
 LOCATION:W1
 END:VEVENT
@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:Podstawy rachunkowości (mgr Dominika Bielec)
 DTSTART;TZID=Europe/Warsaw:20261209T090000
 DTEND;TZID=Europe/Warsaw:20261209T103000
-UID:202612090900-24549@szkolafilmowa
+UID:202612090900-1895@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Dominika Bielec
 LOCATION:W1
 END:VEVENT
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Historia powszechna kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20261207T114500
 DTEND;TZID=Europe/Warsaw:20261207T144500
-UID:202612071145-57310@szkolafilmowa
+UID:202612071145-96401@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:KINO
 END:VEVENT
@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:Kultura wizualna (mgr Lena Pierga)
 DTSTART;TZID=Europe/Warsaw:20261207T091500
 DTEND;TZID=Europe/Warsaw:20261207T113000
-UID:202612070915-50713@szkolafilmowa
+UID:202612070915-75000@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Lena Pierga
 LOCATION:KINO
 END:VEVENT
@@ -41,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20261208T103000
 DTEND;TZID=Europe/Warsaw:20261208T120000
-UID:202612081030-72369@szkolafilmowa
+UID:202612081030-33419@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:K1
 END:VEVENT
@@ -49,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20261208T121500
 DTEND;TZID=Europe/Warsaw:20261208T134500
-UID:202612081215-72369@szkolafilmowa
+UID:202612081215-33419@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:K1
 END:VEVENT
@@ -57,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
 DTSTART;TZID=Europe/Warsaw:20261207T150000
 DTEND;TZID=Europe/Warsaw:20261207T180000
-UID:202612071500-37621@szkolafilmowa
+UID:202612071500-88945@szkolafilmowa
 DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
 LOCATION:KINO
 END:VEVENT
@@ -65,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:Podstawy rachunkowości (mgr Dominika Bielec)
 DTSTART;TZID=Europe/Warsaw:20261216T090000
 DTEND;TZID=Europe/Warsaw:20261216T103000
-UID:202612160900-24549@szkolafilmowa
+UID:202612160900-1895@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Dominika Bielec
 LOCATION:W2
 END:VEVENT
@@ -73,7 +73,7 @@ BEGIN:VEVENT
 SUMMARY:Podstawy rachunkowości (mgr Dominika Bielec)
 DTSTART;TZID=Europe/Warsaw:20261216T104500
 DTEND;TZID=Europe/Warsaw:20261216T121500
-UID:202612161045-24549@szkolafilmowa
+UID:202612161045-1895@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Dominika Bielec
 LOCATION:W2
 END:VEVENT
@@ -81,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:WF (lic. Łukasz Sip)
 DTSTART;TZID=Europe/Warsaw:20261216T170000
 DTEND;TZID=Europe/Warsaw:20261216T190000
-UID:202612161700-3483@szkolafilmowa
+UID:202612161700-75640@szkolafilmowa
 DESCRIPTION:Prowadzący: lic. Łukasz Sip
 LOCATION:P
 END:VEVENT
@@ -89,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:Kultura wizualna (mgr Lena Pierga)
 DTSTART;TZID=Europe/Warsaw:20261214T100000
 DTEND;TZID=Europe/Warsaw:20261214T121500
-UID:202612141000-50713@szkolafilmowa
+UID:202612141000-75000@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Lena Pierga
 LOCATION:KINO
 END:VEVENT
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Reżyseria filmowa  - jak to jest zrobione? (... ...)
 DTSTART;TZID=Europe/Warsaw:20261218T170000
 DTEND;TZID=Europe/Warsaw:20261218T200000
-UID:202612181700-32074@szkolafilmowa
+UID:202612181700-79788@szkolafilmowa
 DESCRIPTION:Prowadzący: ... ...
 LOCATION:KINO
 END:VEVENT
@@ -105,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20261215T121500
 DTEND;TZID=Europe/Warsaw:20261215T134500
-UID:202612151215-72369@szkolafilmowa
+UID:202612151215-33419@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:K2
 END:VEVENT
@@ -113,7 +113,7 @@ BEGIN:VEVENT
 SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20261215T103000
 DTEND;TZID=Europe/Warsaw:20261215T120000
-UID:202612151030-72369@szkolafilmowa
+UID:202612151030-33419@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:K2
 END:VEVENT
@@ -121,7 +121,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
 DTSTART;TZID=Europe/Warsaw:20261214T180000
 DTEND;TZID=Europe/Warsaw:20261214T193000
-UID:202612141800-37621@szkolafilmowa
+UID:202612141800-88945@szkolafilmowa
 DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
 LOCATION:K2
 END:VEVENT
@@ -129,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
 DTSTART;TZID=Europe/Warsaw:20261214T161500
 DTEND;TZID=Europe/Warsaw:20261214T174500
-UID:202612141615-37621@szkolafilmowa
+UID:202612141615-88945@szkolafilmowa
 DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
 LOCATION:K2
 END:VEVENT
@@ -137,7 +137,7 @@ BEGIN:VEVENT
 SUMMARY:Kulturoznawstwo (Katarzyna Czajka-Kominiarczuk)
 DTSTART;TZID=Europe/Warsaw:20261215T173000
 DTEND;TZID=Europe/Warsaw:20261215T194500
-UID:202612151730-90065@szkolafilmowa
+UID:202612151730-4102@szkolafilmowa
 DESCRIPTION:Prowadzący: Katarzyna Czajka-Kominiarczuk
 LOCATION:K2
 END:VEVENT
@@ -145,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Język angielski (mgr Beata Palka)
 DTSTART;TZID=Europe/Warsaw:20261218T090000
 DTEND;TZID=Europe/Warsaw:20261218T111500
-UID:202612180900-82542@szkolafilmowa
+UID:202612180900-33147@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Beata Palka
 LOCATION:W6
 END:VEVENT
@@ -153,7 +153,7 @@ BEGIN:VEVENT
 SUMMARY:Historia powszechna kina (dr Robert Wichrowski)
 DTSTART;TZID=Europe/Warsaw:20261214T141500
 DTEND;TZID=Europe/Warsaw:20261214T154500
-UID:202612141415-41891@szkolafilmowa
+UID:202612141415-63350@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Robert Wichrowski
 LOCATION:KINO
 END:VEVENT
@@ -161,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:Historia powszechna kina (dr Robert Wichrowski)
 DTSTART;TZID=Europe/Warsaw:20261214T123000
 DTEND;TZID=Europe/Warsaw:20261214T140000
-UID:202612141230-41891@szkolafilmowa
+UID:202612141230-63350@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Robert Wichrowski
 LOCATION:KINO
 END:VEVENT
@@ -170,7 +170,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20261217T170000
 DTEND;TZID=Europe/Warsaw:20261217T183000
-UID:202612171700-34585@szkolafilmowa
+UID:202612171700-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -179,7 +179,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20261217T184500
 DTEND;TZID=Europe/Warsaw:20261217T201500
-UID:202612171845-34585@szkolafilmowa
+UID:202612171845-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -188,7 +188,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20261217T151500
 DTEND;TZID=Europe/Warsaw:20261217T164500
-UID:202612171515-34585@szkolafilmowa
+UID:202612171515-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -196,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:WF (lic. Łukasz Sip)
 DTSTART;TZID=Europe/Warsaw:20270107T183000
 DTEND;TZID=Europe/Warsaw:20270107T203000
-UID:202701071830-3483@szkolafilmowa
+UID:202701071830-75640@szkolafilmowa
 DESCRIPTION:Prowadzący: lic. Łukasz Sip
 LOCATION:P
 END:VEVENT
@@ -204,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:Reżyseria filmowa  - jak to jest zrobione? (... ...)
 DTSTART;TZID=Europe/Warsaw:20270108T170000
 DTEND;TZID=Europe/Warsaw:20270108T200000
-UID:202701081700-32074@szkolafilmowa
+UID:202701081700-79788@szkolafilmowa
 DESCRIPTION:Prowadzący: ... ...
 LOCATION:KINO
 END:VEVENT
@@ -212,7 +212,7 @@ BEGIN:VEVENT
 SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20270105T151500
 DTEND;TZID=Europe/Warsaw:20270105T164500
-UID:202701051515-72369@szkolafilmowa
+UID:202701051515-33419@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:K1
 END:VEVENT
@@ -220,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20270105T133000
 DTEND;TZID=Europe/Warsaw:20270105T150000
-UID:202701051330-72369@szkolafilmowa
+UID:202701051330-33419@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:K1
 END:VEVENT
@@ -228,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
 DTSTART;TZID=Europe/Warsaw:20270105T184500
 DTEND;TZID=Europe/Warsaw:20270105T201500
-UID:202701051845-37621@szkolafilmowa
+UID:202701051845-88945@szkolafilmowa
 DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
 LOCATION:K1
 END:VEVENT
@@ -236,7 +236,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
 DTSTART;TZID=Europe/Warsaw:20270105T170000
 DTEND;TZID=Europe/Warsaw:20270105T183000
-UID:202701051700-37621@szkolafilmowa
+UID:202701051700-88945@szkolafilmowa
 DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
 LOCATION:K1
 END:VEVENT
@@ -244,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:Język angielski (mgr Beata Palka)
 DTSTART;TZID=Europe/Warsaw:20270108T090000
 DTEND;TZID=Europe/Warsaw:20270108T111500
-UID:202701080900-82542@szkolafilmowa
+UID:202701080900-33147@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Beata Palka
 LOCATION:W6
 END:VEVENT
@@ -253,7 +253,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20270107T141500
 DTEND;TZID=Europe/Warsaw:20270107T154500
-UID:202701071415-34585@szkolafilmowa
+UID:202701071415-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -262,7 +262,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20270107T123000
 DTEND;TZID=Europe/Warsaw:20270107T140000
-UID:202701071230-34585@szkolafilmowa
+UID:202701071230-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -271,7 +271,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20270107T090000
 DTEND;TZID=Europe/Warsaw:20270107T103000
-UID:202701070900-34585@szkolafilmowa
+UID:202701070900-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -280,7 +280,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20270107T104500
 DTEND;TZID=Europe/Warsaw:20270107T121500
-UID:202701071045-34585@szkolafilmowa
+UID:202701071045-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -288,7 +288,7 @@ BEGIN:VEVENT
 SUMMARY:Podstawy rachunkowości (mgr Dominika Bielec)
 DTSTART;TZID=Europe/Warsaw:20270113T104500
 DTEND;TZID=Europe/Warsaw:20270113T121500
-UID:202701131045-24549@szkolafilmowa
+UID:202701131045-1895@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Dominika Bielec
 LOCATION:W1
 END:VEVENT
@@ -296,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:Podstawy rachunkowości (mgr Dominika Bielec)
 DTSTART;TZID=Europe/Warsaw:20270113T090000
 DTEND;TZID=Europe/Warsaw:20270113T103000
-UID:202701130900-24549@szkolafilmowa
+UID:202701130900-1895@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Dominika Bielec
 LOCATION:W1
 END:VEVENT
@@ -304,7 +304,7 @@ BEGIN:VEVENT
 SUMMARY:WF (lic. Łukasz Sip)
 DTSTART;TZID=Europe/Warsaw:20270114T183000
 DTEND;TZID=Europe/Warsaw:20270114T203000
-UID:202701141830-3483@szkolafilmowa
+UID:202701141830-75640@szkolafilmowa
 DESCRIPTION:Prowadzący: lic. Łukasz Sip
 LOCATION:P
 END:VEVENT
@@ -312,7 +312,7 @@ BEGIN:VEVENT
 SUMMARY:Kultura wizualna (mgr Lena Pierga)
 DTSTART;TZID=Europe/Warsaw:20270111T100000
 DTEND;TZID=Europe/Warsaw:20270111T121500
-UID:202701111000-50713@szkolafilmowa
+UID:202701111000-75000@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Lena Pierga
 LOCATION:KINO
 END:VEVENT
@@ -320,7 +320,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza produkcyjna etiud studenckich (Stanisław Krzemiński)
 DTSTART;TZID=Europe/Warsaw:20270112T154500
 DTEND;TZID=Europe/Warsaw:20270112T171500
-UID:202701121545-77411@szkolafilmowa
+UID:202701121545-68812@szkolafilmowa
 DESCRIPTION:Prowadzący: Stanisław Krzemiński
 LOCATION:K2
 END:VEVENT
@@ -328,7 +328,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza produkcyjna etiud studenckich (Stanisław Krzemiński)
 DTSTART;TZID=Europe/Warsaw:20270112T140000
 DTEND;TZID=Europe/Warsaw:20270112T153000
-UID:202701121400-77411@szkolafilmowa
+UID:202701121400-68812@szkolafilmowa
 DESCRIPTION:Prowadzący: Stanisław Krzemiński
 LOCATION:K2
 END:VEVENT
@@ -336,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20270112T121500
 DTEND;TZID=Europe/Warsaw:20270112T134500
-UID:202701121215-72369@szkolafilmowa
+UID:202701121215-33419@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:K1
 END:VEVENT
@@ -344,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
 DTSTART;TZID=Europe/Warsaw:20270112T103000
 DTEND;TZID=Europe/Warsaw:20270112T120000
-UID:202701121030-72369@szkolafilmowa
+UID:202701121030-33419@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
 LOCATION:K1
 END:VEVENT
@@ -352,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
 DTSTART;TZID=Europe/Warsaw:20270111T180000
 DTEND;TZID=Europe/Warsaw:20270111T193000
-UID:202701111800-37621@szkolafilmowa
+UID:202701111800-88945@szkolafilmowa
 DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
 LOCATION:K1
 END:VEVENT
@@ -360,7 +360,7 @@ BEGIN:VEVENT
 SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
 DTSTART;TZID=Europe/Warsaw:20270111T161500
 DTEND;TZID=Europe/Warsaw:20270111T174500
-UID:202701111615-37621@szkolafilmowa
+UID:202701111615-88945@szkolafilmowa
 DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
 LOCATION:K1
 END:VEVENT
@@ -368,7 +368,7 @@ BEGIN:VEVENT
 SUMMARY:Kulturoznawstwo (Katarzyna Czajka-Kominiarczuk)
 DTSTART;TZID=Europe/Warsaw:20270112T173000
 DTEND;TZID=Europe/Warsaw:20270112T194500
-UID:202701121730-90065@szkolafilmowa
+UID:202701121730-4102@szkolafilmowa
 DESCRIPTION:Prowadzący: Katarzyna Czajka-Kominiarczuk
 LOCATION:K2
 END:VEVENT
@@ -376,7 +376,7 @@ BEGIN:VEVENT
 SUMMARY:Historia powszechna kina (dr Robert Wichrowski)
 DTSTART;TZID=Europe/Warsaw:20270111T141500
 DTEND;TZID=Europe/Warsaw:20270111T154500
-UID:202701111415-41891@szkolafilmowa
+UID:202701111415-63350@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Robert Wichrowski
 LOCATION:KINO
 END:VEVENT
@@ -384,7 +384,7 @@ BEGIN:VEVENT
 SUMMARY:Historia powszechna kina (dr Robert Wichrowski)
 DTSTART;TZID=Europe/Warsaw:20270111T123000
 DTEND;TZID=Europe/Warsaw:20270111T140000
-UID:202701111230-41891@szkolafilmowa
+UID:202701111230-63350@szkolafilmowa
 DESCRIPTION:Prowadzący: dr Robert Wichrowski
 LOCATION:KINO
 END:VEVENT
@@ -393,7 +393,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20270114T141500
 DTEND;TZID=Europe/Warsaw:20270114T154500
-UID:202701141415-34585@szkolafilmowa
+UID:202701141415-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -402,7 +402,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20270114T123000
 DTEND;TZID=Europe/Warsaw:20270114T140000
-UID:202701141230-34585@szkolafilmowa
+UID:202701141230-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -411,7 +411,7 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20270114T104500
 DTEND;TZID=Europe/Warsaw:20270114T121500
-UID:202701141045-34585@szkolafilmowa
+UID:202701141045-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
@@ -420,7 +420,230 @@ SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
  il Przełęcki)
 DTSTART;TZID=Europe/Warsaw:20270114T090000
 DTEND;TZID=Europe/Warsaw:20270114T103000
-UID:202701140900-34585@szkolafilmowa
+UID:202701140900-63643@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Podstawy rachunkowości (mgr Dominika Bielec)
+DTSTART;TZID=Europe/Warsaw:20270120T104500
+DTEND;TZID=Europe/Warsaw:20270120T121500
+UID:202701201045-1895@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Dominika Bielec
+LOCATION:W1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Podstawy rachunkowości (mgr Dominika Bielec)
+DTSTART;TZID=Europe/Warsaw:20270120T090000
+DTEND;TZID=Europe/Warsaw:20270120T103000
+UID:202701200900-1895@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Dominika Bielec
+LOCATION:W1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WF (lic. Łukasz Sip)
+DTSTART;TZID=Europe/Warsaw:20270120T170000
+DTEND;TZID=Europe/Warsaw:20270120T190000
+UID:202701201700-75640@szkolafilmowa
+DESCRIPTION:Prowadzący: lic. Łukasz Sip
+LOCATION:P
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kultura wizualna (mgr Lena Pierga)
+DTSTART;TZID=Europe/Warsaw:20270118T100000
+DTEND;TZID=Europe/Warsaw:20270118T121500
+UID:202701181000-75000@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Lena Pierga
+LOCATION:KINO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Reżyseria filmowa  - jak to jest zrobione? (... ...)
+DTSTART;TZID=Europe/Warsaw:20270122T170000
+DTEND;TZID=Europe/Warsaw:20270122T200000
+UID:202701221700-79788@szkolafilmowa
+DESCRIPTION:Prowadzący: ... ...
+LOCATION:KINO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza produkcyjna etiud studenckich (Stanisław Krzemiński)
+DTSTART;TZID=Europe/Warsaw:20270119T154500
+DTEND;TZID=Europe/Warsaw:20270119T171500
+UID:202701191545-68812@szkolafilmowa
+DESCRIPTION:Prowadzący: Stanisław Krzemiński
+LOCATION:K2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza produkcyjna etiud studenckich (Stanisław Krzemiński)
+DTSTART;TZID=Europe/Warsaw:20270119T140000
+DTEND;TZID=Europe/Warsaw:20270119T153000
+UID:202701191400-68812@szkolafilmowa
+DESCRIPTION:Prowadzący: Stanisław Krzemiński
+LOCATION:K2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
+DTSTART;TZID=Europe/Warsaw:20270119T121500
+DTEND;TZID=Europe/Warsaw:20270119T134500
+UID:202701191215-33419@szkolafilmowa
+DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
+LOCATION:K1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Oblicza polskiego kina (dr Katarzyna Bałdyga)
+DTSTART;TZID=Europe/Warsaw:20270119T103000
+DTEND;TZID=Europe/Warsaw:20270119T120000
+UID:202701191030-33419@szkolafilmowa
+DESCRIPTION:Prowadzący: dr Katarzyna Bałdyga
+LOCATION:K1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
+DTSTART;TZID=Europe/Warsaw:20270118T180000
+DTEND;TZID=Europe/Warsaw:20270118T193000
+UID:202701181800-88945@szkolafilmowa
+DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
+LOCATION:K1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
+DTSTART;TZID=Europe/Warsaw:20270118T161500
+DTEND;TZID=Europe/Warsaw:20270118T174500
+UID:202701181615-88945@szkolafilmowa
+DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
+LOCATION:K1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Język angielski (mgr Beata Palka)
+DTSTART;TZID=Europe/Warsaw:20270122T090000
+DTEND;TZID=Europe/Warsaw:20270122T111500
+UID:202701220900-33147@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Beata Palka
+LOCATION:W6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Historia powszechna kina (dr Robert Wichrowski)
+DTSTART;TZID=Europe/Warsaw:20270118T141500
+DTEND;TZID=Europe/Warsaw:20270118T154500
+UID:202701181415-63350@szkolafilmowa
+DESCRIPTION:Prowadzący: dr Robert Wichrowski
+LOCATION:KINO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Historia powszechna kina (dr Robert Wichrowski)
+DTSTART;TZID=Europe/Warsaw:20270118T123000
+DTEND;TZID=Europe/Warsaw:20270118T140000
+UID:202701181230-63350@szkolafilmowa
+DESCRIPTION:Prowadzący: dr Robert Wichrowski
+LOCATION:KINO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
+ il Przełęcki)
+DTSTART;TZID=Europe/Warsaw:20270121T170000
+DTEND;TZID=Europe/Warsaw:20270121T183000
+UID:202701211700-63643@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
+ il Przełęcki)
+DTSTART;TZID=Europe/Warsaw:20270121T184500
+DTEND;TZID=Europe/Warsaw:20270121T201500
+UID:202701211845-63643@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
+ il Przełęcki)
+DTSTART;TZID=Europe/Warsaw:20270121T151500
+DTEND;TZID=Europe/Warsaw:20270121T164500
+UID:202701211515-63643@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WF (lic. Łukasz Sip)
+DTSTART;TZID=Europe/Warsaw:20270125T170000
+DTEND;TZID=Europe/Warsaw:20270125T190000
+UID:202701251700-75640@szkolafilmowa
+DESCRIPTION:Prowadzący: lic. Łukasz Sip
+LOCATION:P
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza produkcyjna etiud studenckich (Stanisław Krzemiński)
+DTSTART;TZID=Europe/Warsaw:20270127T180000
+DTEND;TZID=Europe/Warsaw:20270127T193000
+UID:202701271800-68812@szkolafilmowa
+DESCRIPTION:Prowadzący: Stanisław Krzemiński
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza produkcyjna etiud studenckich (Stanisław Krzemiński)
+DTSTART;TZID=Europe/Warsaw:20270127T161500
+DTEND;TZID=Europe/Warsaw:20270127T174500
+UID:202701271615-68812@szkolafilmowa
+DESCRIPTION:Prowadzący: Stanisław Krzemiński
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
+DTSTART;TZID=Europe/Warsaw:20270125T113000
+DTEND;TZID=Europe/Warsaw:20270125T130000
+UID:202701251130-88945@szkolafilmowa
+DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
+LOCATION:K1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
+DTSTART;TZID=Europe/Warsaw:20270126T093000
+DTEND;TZID=Europe/Warsaw:20270126T123000
+UID:202701260930-88945@szkolafilmowa
+DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
+LOCATION:K1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Analiza techniczna filmu (dr hab. Katarzyna Taras)
+DTSTART;TZID=Europe/Warsaw:20270125T131500
+DTEND;TZID=Europe/Warsaw:20270125T144500
+UID:202701251315-88945@szkolafilmowa
+DESCRIPTION:Prowadzący: dr hab. Katarzyna Taras
+LOCATION:K1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
+ il Przełęcki)
+DTSTART;TZID=Europe/Warsaw:20270127T143000
+DTEND;TZID=Europe/Warsaw:20270127T160000
+UID:202701271430-63643@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
+ il Przełęcki)
+DTSTART;TZID=Europe/Warsaw:20270128T184500
+DTEND;TZID=Europe/Warsaw:20270128T201500
+UID:202701281845-63643@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
+ il Przełęcki)
+DTSTART;TZID=Europe/Warsaw:20270128T170000
+DTEND;TZID=Europe/Warsaw:20270128T183000
+UID:202701281700-63643@szkolafilmowa
+DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
+LOCATION:W9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planowanie produkcji: analiza kosztorysu i budżetu filmu (mgr Kam
+ il Przełęcki)
+DTSTART;TZID=Europe/Warsaw:20270128T151500
+DTEND;TZID=Europe/Warsaw:20270128T164500
+UID:202701281515-63643@szkolafilmowa
 DESCRIPTION:Prowadzący: mgr Kamil Przełęcki
 LOCATION:W9
 END:VEVENT
